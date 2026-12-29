@@ -63,7 +63,7 @@ export default function Navbar() {
 
       <div className="navbar-actions">
         <a
-          href="https://www.linkedin.com/in/syrian-symposium-5a1b1a448/"
+          href="https://www.linkedin.com/company/syrian-symposium/home/"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Follow us on LinkedIn"
